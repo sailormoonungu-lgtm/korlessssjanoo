@@ -1,4 +1,0 @@
---[[ Kode Lua Baru ]]
-print("Hello World")
-local x = 10
-print(x)
